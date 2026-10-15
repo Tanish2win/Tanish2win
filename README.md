@@ -108,33 +108,62 @@ I'm always interested in connecting with students, engineers, developers, educat
 
 ---
 
-# 🔬 Areas of Interest
+🛠️ Technical Skills
 
-```text
-Electronics
-    │
-    ├── Digital Electronics
-    ├── Analog Electronics
-    ├── Communication Systems
-    ├── Signal Processing
-    ├── VLSI
-    └── Electromagnetics
-           │
-           ▼
+Programming: C, C++, Java, Python
+
+Web Technologies: HTML5, CSS3, JavaScript, Next.js
+
+Embedded Systems & IoT: ESP32, Arduino, microcontrollers, sensor interfacing, Embedded C, data acquisition, UART, SPI, I²C
+
+Tools & Platforms: Git, GitHub, Visual Studio Code, MongoDB
+
+🧭 Areas of Interest
+
+Domain
+
+Focus Areas
+
 Embedded Systems
-    │
-    ├── Microcontrollers
-    ├── Sensors
-    ├── IoT
-    ├── Wireless Communication
-    └── Real-Time Systems
-           │
-           ▼
-Software & AI
-    │
-    ├── Programming
-    ├── Web Development
-    ├── Data Processing
-    ├─
-    
-    
+
+Microcontrollers, sensor interfacing, embedded programming
+
+Internet of Things
+
+Connected devices, monitoring dashboards, sensor data
+
+Electronics
+
+Analog and digital electronics, electronic devices
+
+Communication
+
+Wireless communication, communication systems
+
+Signal Processing
+
+Signals and systems, digital signal processing
+
+VLSI
+
+Digital design and VLSI fundamentals
+
+Software Development
+
+Programming, web technologies, databases
+
+AI & Machine Learning
+
+Exploring intelligent engineering applications
+
+🚀 Current Goals
+
+Build and document practical ECE and embedded-systems projects.
+
+Improve programming and problem-solving skills.
+
+Strengthen web-development and database fundamentals.
+
+Explore interdisciplinary projects combining electronics and software.
+
+Create useful educational resources through StudyBeLike.
